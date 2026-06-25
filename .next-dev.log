@@ -9,3 +9,51 @@
 
  GET / 200 in 3.2s (next.js: 3.1s, application-code: 92ms)
  GET / 200 in 54ms (next.js: 4ms, application-code: 50ms)
+✓ Compiled in 42ms
+✓ Compiled in 44ms
+ GET / 200 in 102ms (next.js: 11ms, application-code: 91ms)
+ GET / 200 in 286ms (next.js: 156ms, application-code: 129ms)
+ GET / 200 in 32ms (next.js: 15ms, application-code: 18ms)
+ GET / 200 in 35ms (next.js: 4ms, application-code: 31ms)
+ GET / 200 in 120ms (next.js: 2ms, application-code: 118ms)
+ GET / 200 in 56ms (next.js: 28ms, application-code: 28ms)
+ GET / 200 in 73ms (next.js: 2ms, application-code: 71ms)
+ GET / 200 in 71ms (next.js: 4ms, application-code: 67ms)
+ GET / 200 in 71ms (next.js: 14ms, application-code: 56ms)
+ GET / 200 in 71ms (next.js: 25ms, application-code: 46ms)
+ GET / 200 in 72ms (next.js: 36ms, application-code: 36ms)
+ GET / 200 in 28ms (next.js: 1782µs, application-code: 26ms)
+ GET / 200 in 15ms (next.js: 1538µs, application-code: 14ms)
+ GET / 200 in 42ms (next.js: 25ms, application-code: 17ms)
+✓ Compiled in 25ms
+ GET / 200 in 42ms (next.js: 26ms, application-code: 15ms)
+✓ Compiled in 23ms
+ GET / 200 in 80ms (next.js: 1806µs, application-code: 79ms)
+ GET / 200 in 21ms (next.js: 1462µs, application-code: 19ms)
+ GET /design-system 200 in 218ms (next.js: 185ms, application-code: 33ms)
+ GET / 200 in 22ms (next.js: 1540µs, application-code: 21ms)
+ GET / 200 in 24ms (next.js: 1470µs, application-code: 23ms)
+ GET /design-system 200 in 25ms (next.js: 1596µs, application-code: 24ms)
+ GET /design-system 200 in 24ms (next.js: 1433µs, application-code: 23ms)
+ GET / 200 in 22ms (next.js: 1408µs, application-code: 21ms)
+✓ Compiled in 27ms
+ GET / 200 in 70ms (next.js: 50ms, application-code: 20ms)
+ GET /design-system 200 in 68ms (next.js: 7ms, application-code: 62ms)
+ GET / 200 in 53ms (next.js: 2ms, application-code: 51ms)
+ GET / 200 in 24ms (next.js: 1549µs, application-code: 23ms)
+✓ Compiled in 45ms
+✓ Compiled in 28ms
+ GET / 200 in 145ms (next.js: 78ms, application-code: 68ms)
+ GET / 200 in 40ms (next.js: 3ms, application-code: 37ms)
+ GET /design-system 200 in 40ms (next.js: 16ms, application-code: 24ms)
+ GET / 200 in 13ms (next.js: 1284µs, application-code: 12ms)
+ GET / 200 in 93ms (next.js: 1518µs, application-code: 91ms)
+ GET / 200 in 32ms (next.js: 1533µs, application-code: 30ms)
+ GET / 200 in 22ms (next.js: 1553µs, application-code: 20ms)
+ GET / 200 in 31ms (next.js: 2ms, application-code: 29ms)
+ GET / 200 in 27ms (next.js: 3ms, application-code: 25ms)
+✓ Compiled in 25ms
+ GET / 200 in 169ms (next.js: 124ms, application-code: 45ms)
+ GET /design-system 200 in 170ms (next.js: 52ms, application-code: 118ms)
+ GET / 200 in 26ms (next.js: 1877µs, application-code: 24ms)
+ GET / 200 in 13ms (next.js: 1607µs, application-code: 12ms)
